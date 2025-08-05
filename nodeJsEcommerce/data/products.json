@@ -1,0 +1,86 @@
+[
+  {
+    "id": "PROD_1",
+    "product_title": "cricket-ball-isolateds",
+    "product_price": "1000",
+    "product_description": "A cricket ball is a hard, solid ball used to play cricket. A cricket ball consists of a cork core wound with string then a leather cover stitched on, and manufacture is regulated by cricket law at level.",
+    "image_path": "/uploads/product-1740416458270.jpg"
+  },
+  {
+    "id": "PROD_2",
+    "product_title": "Cricket-Bat",
+    "product_price": "5000",
+    "product_description": "The blade of the paddle-shaped bat is made of willow and must not be broader than 4.25 inches (10.8 cm). The length of the bat, including the handle, must not exceed 38 inches (96.5 cm).",
+    "image_path": "/uploads/product-1740416781628.jpg"
+  },
+  {
+    "id": "PROD_1714367009230_540",
+    "product_title": "Different-balls",
+    "product_price": "6000",
+    "product_description": "A cricket ball is a hard, solid ball used to play cricket. A cricket ball consists of a cork core wound with string then a leather cover stitched on, and manufacture is regulated by cricket law at level.",
+    "image_path": "/uploads/product-1740417011564.jpg"
+  },
+  {
+    "id": "PROD_1714367464554_841",
+    "product_title": "Glove-motocross",
+    "product_price": "5000",
+    "product_description": "png-transparent-enduro-glove-motocross-clothing-pants-motocross-sport-sports-equipment-sports-thumbnail",
+    "image_path": "/uploads/product-1740417102889.png"
+  },
+  {
+    "id": "PROD_1714372688739_780",
+    "product_title": "Trophies-thumbnail",
+    "product_price": "5000",
+    "product_description": "png-transparent-trophy-google-s-adobe-illustrator-glass-trophy-poster-happy-birthday-vector-images-trophies-thumbnail",
+    "image_path": "/uploads/product-1740417180670.png"
+  },
+  {
+    "id": "PROD_1740151381325_581",
+    "product_title": "Skate-shoe-footwear-sportswear",
+    "product_price": "10000",
+    "product_description": "png-transparent-sneakers-skate-shoe-footwear-sportswear-soccer-element-white-sport-teal-thumbnail",
+    "image_path": "/uploads/product-1740417256519.png"
+  },
+  {
+    "id": "PROD_1740152357934_234",
+    "product_title": "Ball",
+    "product_price": "2000",
+    "product_description": "png-transparent-lotion-bath-bomb-bubble-bath-bath-fizzies-cosmetics-bath-ball-decoration-material-cream-food-bathroom-thumbnail",
+    "image_path": "/uploads/product-1740417340282.png"
+  },
+  {
+    "id": "PROD_1740152386050_754",
+    "product_title": "logo-thumbnail",
+    "product_price": "1000",
+    "product_description": "Logos are images, texts, shapes, or a combination of the three that depict the name and purpose of a business – to put it simply. However, a logo can and should be more than a symbol of identification.",
+    "image_path": "/uploads/product-1740417454578.png"
+  },
+  {
+    "id": "PROD_1740152413314_763",
+    "product_title": "Trophy",
+    "product_price": "10000",
+    "product_description": "png-transparent-trophy-2010-volkswagen-passat-painting-honor-trophy-glass-medal-photography-thumbnail",
+    "image_path": "/uploads/product-1740417557492.png"
+  },
+  {
+    "id": "PROD_1740152966691_460",
+    "product_title": "Hand-sports-soccer-goalie-glove-thumbnail",
+    "product_price": "5000",
+    "product_description": "png-transparent-glove-alpine-skiing-leki-lenhart-gmbh-ski-poles-skiing-hand-sports-soccer-goalie-glove-thumbnail",
+    "image_path": "/uploads/product-1740417641194.png"
+  },
+  {
+    "id": "PROD_1740416883465_493",
+    "product_title": "3-color-tshirt-mockup-design",
+    "product_price": "3000",
+    "product_description": "Traditionally, it has short sleeves and a round neckline, known as a crew neck, which lacks a collar. T-shirts are generally made of stretchy, light, and inexpensive fabric and are easy to clean.",
+    "image_path": "/uploads/product-1740416883453.jpg"
+  },
+  {
+    "id": "PROD_1754421207079_299",
+    "product_title": "T-Shirt",
+    "product_price": "500",
+    "product_description": "ooo",
+    "image_path": "/uploads/product-1754421207078.jpg"
+  }
+]
